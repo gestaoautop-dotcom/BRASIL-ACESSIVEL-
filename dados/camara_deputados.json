@@ -1,8 +1,8 @@
 {
   "source": "Câmara dos Deputados",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
-  "fetchedAt": "2026-11-30T22:41:54.350Z",
-  "hash": "985ee7a4f6457b66a618eb96e51f782268902c30c59948ade578622aff9ff974",
+  "fetchedAt": "2026-12-02T07:01:06.822Z",
+  "hash": "3b64862f6816d11034ec4d602459cf451acc8eaa7e008a86527f29294594ef50",
   "count": 513,
   "records": [
     {
@@ -236,19 +236,6 @@
       "partido": "CIDADANIA",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/178972.jpg",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/178972",
-      "remuneracao": null,
-      "inicio": null
-    },
-    {
-      "id": "camara:204571",
-      "nome": "Alex Santana",
-      "cargo": "Deputado(a) federal",
-      "orgao": "Câmara dos Deputados",
-      "poder": "Legislativo",
-      "uf": "BA",
-      "partido": "REPUBLICANOS",
-      "foto": "https://www.camara.leg.br/internet/deputado/bandep/204571.jpg",
-      "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/204571",
       "remuneracao": null,
       "inicio": null
     },
@@ -4227,6 +4214,19 @@
       "partido": "PL",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/133810.jpg",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/133810",
+      "remuneracao": null,
+      "inicio": null
+    },
+    {
+      "id": "camara:204558",
+      "nome": "Marcelo Nilo",
+      "cargo": "Deputado(a) federal",
+      "orgao": "Câmara dos Deputados",
+      "poder": "Legislativo",
+      "uf": "BA",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camara.leg.br/internet/deputado/bandep/204558.jpg",
+      "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/204558",
       "remuneracao": null,
       "inicio": null
     },
