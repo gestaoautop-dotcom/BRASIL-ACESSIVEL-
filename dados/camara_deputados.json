@@ -1,7 +1,7 @@
 {
   "source": "Câmara dos Deputados",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
-  "fetchedAt": "2026-12-02T07:01:06.822Z",
+  "fetchedAt": "2026-12-03T11:42:53.160Z",
   "hash": "3b64862f6816d11034ec4d602459cf451acc8eaa7e008a86527f29294594ef50",
   "count": 513,
   "records": [
