@@ -1,8 +1,8 @@
 {
   "source": "Câmara dos Deputados",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
-  "fetchedAt": "2026-12-03T11:42:53.160Z",
-  "hash": "3b64862f6816d11034ec4d602459cf451acc8eaa7e008a86527f29294594ef50",
+  "fetchedAt": "2026-12-04T18:05:48.871Z",
+  "hash": "ddc8b6fc0d493ef60bf1934dcc915ccf6fe6d80767b52826b7ce54acbd9dee46",
   "count": 513,
   "records": [
     {
@@ -2303,19 +2303,6 @@
       "partido": "REPUBLICANOS",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204482.jpg",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/204482",
-      "remuneracao": null,
-      "inicio": null
-    },
-    {
-      "id": "camara:74454",
-      "nome": "Eunício Oliveira",
-      "cargo": "Deputado(a) federal",
-      "orgao": "Câmara dos Deputados",
-      "poder": "Legislativo",
-      "uf": "CE",
-      "partido": "MDB",
-      "foto": "https://www.camara.leg.br/internet/deputado/bandep/74454.jpg",
-      "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/74454",
       "remuneracao": null,
       "inicio": null
     },
@@ -4786,6 +4773,19 @@
       "partido": "PT",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204453.jpg",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/204453",
+      "remuneracao": null,
+      "inicio": null
+    },
+    {
+      "id": "camara:233218",
+      "nome": "Nelinho Freitas",
+      "cargo": "Deputado(a) federal",
+      "orgao": "Câmara dos Deputados",
+      "poder": "Legislativo",
+      "uf": "CE",
+      "partido": "MDB",
+      "foto": "https://www.camara.leg.br/internet/deputado/bandep/233218.jpg",
+      "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/233218",
       "remuneracao": null,
       "inicio": null
     },
