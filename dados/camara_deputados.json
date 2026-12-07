@@ -1,9 +1,9 @@
 {
   "source": "Câmara dos Deputados",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
-  "fetchedAt": "2026-12-06T17:58:01.521Z",
-  "hash": "ddc8b6fc0d493ef60bf1934dcc915ccf6fe6d80767b52826b7ce54acbd9dee46",
-  "count": 513,
+  "fetchedAt": "2026-12-07T22:58:40.878Z",
+  "hash": "f0abede33b66713037fffe4158e102e1f0990b8c58581a2a83a509b9f3fac777",
+  "count": 512,
   "records": [
     {
       "id": "camara:204379",
@@ -4773,19 +4773,6 @@
       "partido": "PT",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204453.jpg",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/204453",
-      "remuneracao": null,
-      "inicio": null
-    },
-    {
-      "id": "camara:233218",
-      "nome": "Nelinho Freitas",
-      "cargo": "Deputado(a) federal",
-      "orgao": "Câmara dos Deputados",
-      "poder": "Legislativo",
-      "uf": "CE",
-      "partido": "MDB",
-      "foto": "https://www.camara.leg.br/internet/deputado/bandep/233218.jpg",
-      "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/233218",
       "remuneracao": null,
       "inicio": null
     },
