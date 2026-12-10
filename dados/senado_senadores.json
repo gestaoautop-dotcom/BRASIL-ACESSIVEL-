@@ -1,8 +1,8 @@
 {
   "source": "Senado Federal",
   "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
-  "fetchedAt": "2026-12-08T21:26:11.534Z",
-  "hash": "d0954d4a7a86c8b46cc677f533a14ce3335d4f6d06d9bf823ee12fc004567ea8",
+  "fetchedAt": "2026-12-10T00:10:33.281Z",
+  "hash": "84bb3ce6b7abb6a84529fa711616a7564c09b5498a58f95581b7e72650d08933",
   "count": 81,
   "records": [
     {
@@ -275,6 +275,19 @@
       "partido": "MDB",
       "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg",
       "fonte": "https://legis.senado.leg.br/dadosabertos/senador/4994.json",
+      "remuneracao": null,
+      "inicio": null
+    },
+    {
+      "id": "senado:5976",
+      "nome": "Eduardo Girão",
+      "cargo": "Senador(a)",
+      "orgao": "Senado Federal",
+      "poder": "Legislativo",
+      "uf": "CE",
+      "partido": "NOVO",
+      "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg",
+      "fonte": "https://legis.senado.leg.br/dadosabertos/senador/5976.json",
       "remuneracao": null,
       "inicio": null
     },
@@ -873,19 +886,6 @@
       "partido": "S/Partido",
       "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5322.jpg",
       "fonte": "https://legis.senado.leg.br/dadosabertos/senador/5322.json",
-      "remuneracao": null,
-      "inicio": null
-    },
-    {
-      "id": "senado:5974",
-      "nome": "Sargento Reginauro",
-      "cargo": "Senador(a)",
-      "orgao": "Senado Federal",
-      "poder": "Legislativo",
-      "uf": "CE",
-      "partido": "PSDB",
-      "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5974.jpg",
-      "fonte": "https://legis.senado.leg.br/dadosabertos/senador/5974.json",
       "remuneracao": null,
       "inicio": null
     },
