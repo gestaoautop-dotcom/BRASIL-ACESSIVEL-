@@ -1,8 +1,8 @@
 {
   "source": "Senado Federal",
   "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
-  "fetchedAt": "2026-12-10T00:10:33.281Z",
-  "hash": "84bb3ce6b7abb6a84529fa711616a7564c09b5498a58f95581b7e72650d08933",
+  "fetchedAt": "2026-12-11T02:43:01.468Z",
+  "hash": "a42d04f17c16e3166c67a8991bb7bc7280634f8ebeb12247c93a5bf60228e082",
   "count": 81,
   "records": [
     {
@@ -167,7 +167,7 @@
       "cargo": "Senador(a)",
       "orgao": "Senado Federal",
       "poder": "Legislativo",
-      "uf": "PI",
+      "uf": null,
       "partido": "PP",
       "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador739.jpg",
       "fonte": "https://legis.senado.leg.br/dadosabertos/senador/739.json",

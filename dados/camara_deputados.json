@@ -1,9 +1,9 @@
 {
   "source": "Câmara dos Deputados",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
-  "fetchedAt": "2026-12-10T00:10:33.281Z",
-  "hash": "f0abede33b66713037fffe4158e102e1f0990b8c58581a2a83a509b9f3fac777",
-  "count": 512,
+  "fetchedAt": "2026-12-11T02:43:01.468Z",
+  "hash": "982e832b9e7d9c02ca566b81df82453e1a7cf66e8f4360929896feedc13cbb97",
+  "count": 513,
   "records": [
     {
       "id": "camara:204379",
@@ -4721,6 +4721,19 @@
       "partido": "PL",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/160561.jpg",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/160561",
+      "remuneracao": null,
+      "inicio": null
+    },
+    {
+      "id": "camara:238160",
+      "nome": "Moaceny Félix",
+      "cargo": "Deputado(a) federal",
+      "orgao": "Câmara dos Deputados",
+      "poder": "Legislativo",
+      "uf": "CE",
+      "partido": "MDB",
+      "foto": "https://www.camara.leg.br/internet/deputado/bandep/238160.jpg",
+      "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/238160",
       "remuneracao": null,
       "inicio": null
     },

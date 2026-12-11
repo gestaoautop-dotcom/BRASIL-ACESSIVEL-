@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T00:10:33.281Z",
+  "updatedAt": "2026-12-11T02:43:01.468Z",
   "status": {
     "camara_deputados": "ok",
     "senado_senadores": "ok"
@@ -10,9 +10,9 @@
       "id": "camara_deputados",
       "name": "Câmara dos Deputados",
       "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
-      "count": 512,
-      "fetchedAt": "2026-12-10T00:10:33.281Z",
-      "hash": "f0abede33b66713037fffe4158e102e1f0990b8c58581a2a83a509b9f3fac777",
+      "count": 513,
+      "fetchedAt": "2026-12-11T02:43:01.468Z",
+      "hash": "982e832b9e7d9c02ca566b81df82453e1a7cf66e8f4360929896feedc13cbb97",
       "status": "ok"
     },
     {
@@ -20,8 +20,8 @@
       "name": "Senado Federal",
       "sourceUrl": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
       "count": 81,
-      "fetchedAt": "2026-12-10T00:10:33.281Z",
-      "hash": "84bb3ce6b7abb6a84529fa711616a7564c09b5498a58f95581b7e72650d08933",
+      "fetchedAt": "2026-12-11T02:43:01.468Z",
+      "hash": "a42d04f17c16e3166c67a8991bb7bc7280634f8ebeb12247c93a5bf60228e082",
       "status": "ok"
     }
   ]
