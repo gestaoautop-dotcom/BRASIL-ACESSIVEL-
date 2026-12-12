@@ -1,9 +1,9 @@
 {
   "source": "Senado Federal",
   "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
-  "fetchedAt": "2026-12-11T02:43:01.468Z",
-  "hash": "a42d04f17c16e3166c67a8991bb7bc7280634f8ebeb12247c93a5bf60228e082",
-  "count": 81,
+  "fetchedAt": "2026-12-12T02:34:13.913Z",
+  "hash": "1eca37d6e8e6a7c6cb65c01b32b478e80b3f6e795e512d7b67b99f509a63eaa9",
+  "count": 80,
   "records": [
     {
       "id": "senado:5672",
@@ -158,19 +158,6 @@
       "partido": "PSB",
       "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5973.jpg",
       "fonte": "https://legis.senado.leg.br/dadosabertos/senador/5973.json",
-      "remuneracao": null,
-      "inicio": null
-    },
-    {
-      "id": "senado:739",
-      "nome": "Ciro Nogueira",
-      "cargo": "Senador(a)",
-      "orgao": "Senado Federal",
-      "poder": "Legislativo",
-      "uf": null,
-      "partido": "PP",
-      "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador739.jpg",
-      "fonte": "https://legis.senado.leg.br/dadosabertos/senador/739.json",
       "remuneracao": null,
       "inicio": null
     },
