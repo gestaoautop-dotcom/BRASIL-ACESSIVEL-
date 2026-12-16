@@ -1,24 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T04:23:46.051Z",
+  "updatedAt": "2026-12-16T19:29:45.093Z",
   "status": {
-    "camara_deputados": "error",
-    "senado_senadores": "error"
+    "camara_deputados": "ok",
+    "senado_senadores": "ok"
   },
   "sources": [
     {
       "id": "camara_deputados",
       "name": "Câmara dos Deputados",
       "sourceUrl": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
-      "status": "error",
-      "error": "TypeError: fetch failed"
+      "count": 513,
+      "fetchedAt": "2026-12-16T19:29:45.093Z",
+      "hash": "982e832b9e7d9c02ca566b81df82453e1a7cf66e8f4360929896feedc13cbb97",
+      "status": "ok"
     },
     {
       "id": "senado_senadores",
       "name": "Senado Federal",
       "sourceUrl": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
-      "status": "error",
-      "error": "TypeError: fetch failed"
+      "count": 81,
+      "fetchedAt": "2026-12-16T19:29:45.093Z",
+      "hash": "412a7286db683a1e8616ac1e4edea399bca86f1f00b74f3bf1ac7e955eab4833",
+      "status": "ok"
     }
   ]
 }
