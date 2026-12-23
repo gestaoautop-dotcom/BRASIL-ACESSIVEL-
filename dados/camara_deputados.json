@@ -1,8 +1,8 @@
 {
   "source": "Câmara dos Deputados",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
-  "fetchedAt": "2026-12-21T19:09:27.689Z",
-  "hash": "2a42a306e9143309e985e421f9764db4e0eb17ec924c7c413b5ca555e533319e",
+  "fetchedAt": "2026-12-23T16:42:46.701Z",
+  "hash": "7b3bcf9f70413de894ed7da9def1515a9f6a22c20d4ef93db99d88435b275ca0",
   "count": 513,
   "records": [
     {
@@ -3483,7 +3483,7 @@
       "orgao": "Câmara dos Deputados",
       "poder": "Legislativo",
       "uf": "AP",
-      "partido": "PDT",
+      "partido": "REPUBLICANOS",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/220578.jpg",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/220578",
       "remuneracao": null,

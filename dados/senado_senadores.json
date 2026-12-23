@@ -1,9 +1,9 @@
 {
   "source": "Senado Federal",
   "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
-  "fetchedAt": "2026-12-21T19:09:27.689Z",
-  "hash": "d9865e7e2d0abb9fb5f918af93aa2826d354a29fd17a39e6996a49c4e95caa06",
-  "count": 82,
+  "fetchedAt": "2026-12-23T16:42:46.701Z",
+  "hash": "84bb3ce6b7abb6a84529fa711616a7564c09b5498a58f95581b7e72650d08933",
+  "count": 81,
   "records": [
     {
       "id": "senado:5672",
@@ -392,19 +392,6 @@
       "partido": "PL",
       "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5894.jpg",
       "fonte": "https://legis.senado.leg.br/dadosabertos/senador/5894.json",
-      "remuneracao": null,
-      "inicio": null
-    },
-    {
-      "id": "senado:5900",
-      "nome": "Gil Paraibano",
-      "cargo": "Senador(a)",
-      "orgao": "Senado Federal",
-      "poder": "Legislativo",
-      "uf": null,
-      "partido": "PP",
-      "foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5900.jpg",
-      "fonte": "https://legis.senado.leg.br/dadosabertos/senador/5900.json",
       "remuneracao": null,
       "inicio": null
     },
