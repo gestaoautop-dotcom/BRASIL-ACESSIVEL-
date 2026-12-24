@@ -1,8 +1,8 @@
 {
   "source": "Câmara dos Deputados",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
-  "fetchedAt": "2026-12-23T16:42:46.701Z",
-  "hash": "7b3bcf9f70413de894ed7da9def1515a9f6a22c20d4ef93db99d88435b275ca0",
+  "fetchedAt": "2026-12-24T16:35:58.240Z",
+  "hash": "a9049dfb5d7840885cdc058da56ffaa6bfb5d01fe762df120f95ea6d4aa5cd6e",
   "count": 513,
   "records": [
     {
@@ -2749,6 +2749,19 @@
       "inicio": null
     },
     {
+      "id": "camara:74383",
+      "nome": "Giacobo",
+      "cargo": "Deputado(a) federal",
+      "orgao": "Câmara dos Deputados",
+      "poder": "Legislativo",
+      "uf": "PR",
+      "partido": "PSD",
+      "foto": "https://www.camara.leg.br/internet/deputado/bandep/74383.jpg",
+      "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/74383",
+      "remuneracao": null,
+      "inicio": null
+    },
+    {
       "id": "camara:204491",
       "nome": "Gilberto Abramo",
       "cargo": "Deputado(a) federal",
@@ -3148,19 +3161,6 @@
       "partido": "MDB",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204436.jpg",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/204436",
-      "remuneracao": null,
-      "inicio": null
-    },
-    {
-      "id": "camara:225846",
-      "nome": "Itamar Paim",
-      "cargo": "Deputado(a) federal",
-      "orgao": "Câmara dos Deputados",
-      "poder": "Legislativo",
-      "uf": "PR",
-      "partido": "PL",
-      "foto": "https://www.camara.leg.br/internet/deputado/bandep/225846.jpg",
-      "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/225846",
       "remuneracao": null,
       "inicio": null
     },
@@ -5017,7 +5017,7 @@
       "orgao": "Câmara dos Deputados",
       "poder": "Legislativo",
       "uf": "BA",
-      "partido": "AVANTE",
+      "partido": "PODE",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/204553.jpg",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/204553",
       "remuneracao": null,
