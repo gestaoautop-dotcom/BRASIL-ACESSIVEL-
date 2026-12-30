@@ -1,8 +1,8 @@
 {
   "source": "Câmara dos Deputados",
   "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
-  "fetchedAt": "2026-12-29T17:22:18.438Z",
-  "hash": "a9049dfb5d7840885cdc058da56ffaa6bfb5d01fe762df120f95ea6d4aa5cd6e",
+  "fetchedAt": "2026-12-30T20:48:36.637Z",
+  "hash": "5cf1b8c24bbd84fb2c070681eec76f953ecafcd0adc81d3b914461849da46a72",
   "count": 513,
   "records": [
     {
@@ -3048,19 +3048,6 @@
       "inicio": null
     },
     {
-      "id": "camara:178884",
-      "nome": "Hildo Rocha",
-      "cargo": "Deputado(a) federal",
-      "orgao": "Câmara dos Deputados",
-      "poder": "Legislativo",
-      "uf": "MA",
-      "partido": "MDB",
-      "foto": "https://www.camara.leg.br/internet/deputado/bandep/178884.jpg",
-      "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
-      "remuneracao": null,
-      "inicio": null
-    },
-    {
       "id": "camara:141450",
       "nome": "Hugo Leal",
       "cargo": "Deputado(a) federal",
@@ -5878,6 +5865,19 @@
       "partido": "PL",
       "foto": "https://www.camara.leg.br/internet/deputado/bandep/220620.jpg",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/220620",
+      "remuneracao": null,
+      "inicio": null
+    },
+    {
+      "id": "camara:73806",
+      "nome": "Roseana Sarney",
+      "cargo": "Deputado(a) federal",
+      "orgao": "Câmara dos Deputados",
+      "poder": "Legislativo",
+      "uf": "MA",
+      "partido": "MDB",
+      "foto": "https://www.camara.leg.br/internet/deputado/bandep/73806.jpg",
+      "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados/73806",
       "remuneracao": null,
       "inicio": null
     },
